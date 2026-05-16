@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #ffffff;
+}
+
+.stopwatch-container {
+    background: rgba(30, 41, 59, 0.7);
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+    color: #38bdf8;
+}
+
+.display {
+    font-size: 3.5rem;
+    font-weight: 600;
+    font-family: monospace;
+    margin-bottom: 2rem;
+    background: #0f172a;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.colon {
+    position: relative;
+    bottom: 4px; /* Isse colon perfect center me aa jayega */
+    margin: 0 4px; /* Thoda gap dene ke liye */
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    flex: 1;
+    padding: 0.75rem 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.start { background-color: #22c55e; color: white; }
+.start:hover:not(:disabled) { background-color: #16a34a; }
+
+.pause { background-color: #eab308; color: white; }
+.pause:hover:not(:disabled) { background-color: #ca8a04; }
+
+.lap { background-color: #3b82f6; color: white; }
+.lap:hover:not(:disabled) { background-color: #2563eb; }
+
+.reset { background-color: #ef4444; color: white; }
+.reset:hover:not(:disabled) { background-color: #dc2626; }
+
+.laps-container {
+    max-height: 200px;
+    overflow-y: auto;
+    background: #0f172a;
+    border-radius: 8px;
+    padding: 1rem;
+    border: 1px solid #334155;
+}
+
+.laps-container h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+    color: #94a3b8;
+    text-align: left;
+}
+
+#lapsList {
+    list-style: none;
+}
+
+#lapsList li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #1e293b;
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+#lapsList li:last-child {
+    border-bottom: none;
+}
+
+.lap-index {
+    color: #38bdf8;
+}
